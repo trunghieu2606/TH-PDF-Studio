@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.6",
+    "version": "1.3.7",
     "released_at": "2026-12-29",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.6/TH_PDF_Studio.exe",
-    "sha256": "05ecbc34e77b2d1ad94700c62a747c854df5726cd52236f9bf35fd09c6a7714b",
-    "changelog": "Bản cập nhật v1.3.6 (29/12/2026):\n- Tích hợp ký số trực tiếp bằng USB Token CA (VNPT-CA, Viettel-CA, FPT-CA, BKAV, MISA...) qua Windows Certificate Store (hỗ trợ cả CNG/KSP lẫn Legacy CryptoAPI/CSP).\n- Bổ sung tab '🔌 USB Token / Windows Store' trong hộp thoại Ký số PDF, tự động nhúng chuỗi chứng thư CA trung gian và kiểm tra Trust Chain trên Windows khi xác thực.\n- Tách lớp PdfSigner kết hợp asn1crypto (kèm bộ dựng DER RFC 5652 dự phòng), nâng bộ đệm chữ ký SIG_PLACEHOLDER_BYTES lên 32 KB (65.536 ký tự hex).\n- Chạy thao tác ký số trên luồng nền QThread (DigitalSignWorker) để không bao giờ treo giao diện khi chờ nhập mã PIN USB Token.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.7/TH_PDF_Studio.exe",
+    "sha256": "cf18e4cefc028abd4ecb7c721c99f4279aa661ee74f7adac5ae62466130f4146",
+    "changelog": "Bản cập nhật v1.3.7 (29/12/2026):\n- Bổ sung xóa bôi vàng (Highlight): thêm nút '🧹 Xóa tô' (click hoặc kéo khoanh để xóa vết bôi màu), nút '🗑 Xóa hết trang' và hỗ trợ chuột phải trực tiếp lên vùng đã bôi để xóa nhanh (có hoàn tác Ctrl+Z).\n- Làm nổi bật rõ ràng nút màu bôi đang chọn (dấu ✔ + viền đậm nổi) và đồng bộ màu khung xem trước theo đúng màu đã chọn.\n- Thu gọn khung nhập & sửa chữ ôm sát nội dung, làm mờ trong suốt ở cả 3 trạng thái (đang gõ, nhấp chọn, kéo di chuyển) để nhìn rõ đường kẻ bảng và chữ phía sau.\n- Sửa lỗi chọn nhiều dòng khi kéo bôi màu và sửa vị trí sự kiện nhấp đúp chữ ký ảnh trên trang PDF.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-29T15:06:28",
+    "revocation_updated_at": "2026-12-29T16:04:34",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "ZzsPmC+fK0FclCAF6tAj26GCwk5lMiiLUDa7MkiNmDMzAIp7jb14eL8j1JgzsAELGi/AgL/UX5WxuqurK4X/Dg=="
+  "signature": "XK3jt9qV+Fo/Dj1/T7CgvztePwwIaquBF72I1Y6to8/R7TMEx+CVWnEUdfiVaBF3cEom4eUavY8FTf3D2vhQCA=="
 }
