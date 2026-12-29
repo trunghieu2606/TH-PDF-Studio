@@ -1,5 +1,17 @@
 {
-  "product": "TH_PDF_STUDIO",
-  "version": "1.2.5",
-  "revoked_hwids": []
+  "payload": {
+    "product": "TH_PDF_STUDIO",
+    "version": "1.2.8",
+    "released_at": "2026-12-29",
+    "package_type": "exe",
+    "lan_file": "TH_PDF_Studio.exe",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.2.8/TH_PDF_Studio.exe",
+    "sha256": "79f3e8a25572f226e3ebf316ae4ff667c71c5c00f6f14ebeb7c83fe20f18bf9e",
+    "changelog": "Bản cập nhật v1.2.8 (29/12/2026):\n- Bổ sung tính năng cài đặt Mã khóa (PIN / Mật khẩu) bảo vệ khi mở ứng dụng admin_keygen.exe (mã hóa PBKDF2-HMAC-SHA256, chống dò sai quá 5 lần, nút Khóa ngay).\n- Bổ sung nút Đặt / Đổi mật khẩu trực tiếp cho file Private Key (.pem) hiện tại mà KHÔNG làm đổi cặp khóa hay ảnh hưởng các key đã cấp.\n- Giữ nguyên cấu trúc đồng bộ 1 thư mục TH_PDF_Studio và toàn bộ tính năng tự đẩy GitHub / thu hồi key ngoài LAN.",
+    "force_update": false,
+    "revoked_hwids": [],
+    "revocation_updated_at": "2026-12-29T08:47:45",
+    "issuer": "TRUNG HIEU"
+  },
+  "signature": "M/a5+MnatdW4u3+vtCqk+zzzZ9xgC0dj5+wVCv1FKnCTOcJDTErLPMXFXKT3vZbCGEO79iIVvWJf4yT5Yk+IDg=="
 }
