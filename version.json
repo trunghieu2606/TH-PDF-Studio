@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.3",
+    "version": "1.3.4",
     "released_at": "2026-12-29",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.3/TH_PDF_Studio.exe",
-    "sha256": "865426511971f7c3b283024976120144d96ee092559eb13477b1003f7e659ef5",
-    "changelog": "Bản cập nhật v1.3.3 (29/12/2026):\n- Sửa mất chữ dòng thứ 2 trên nút công cụ Ribbon (tự tính chiều cao vừa 2 dòng theo DPI Windows).\n- Mở rộng dải Tab thanh công cụ Ribbon để hiển thị đủ 6 tab không cần bấm mũi tên qua lại.\n- Sửa dứt điểm lỗi tự tắt app khi bấm Đóng dấu hàng loạt (guard khởi tạo UI & thêm nhật ký lỗi toàn cục).\n- Bôi vàng chữ: bổ sung tự định vị dòng chữ (click 1 dòng hoặc kéo bắt chữ) kèm 4 màu tô và công tắc tự do.\n- Chữ ký/Con dấu: thuật toán tách nền cục bộ xử lý sạch nền giấy xám/ám vàng/đổ bóng, chỉnh trực tiếp ngưỡng tách nền và di chuyển/chỉnh sửa/xóa lại được sau khi đã chèn (nhấp đúp hoặc vào Chèn chữ ký).",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.4/TH_PDF_Studio.exe",
+    "sha256": "1c0a5c2e8ba3121113bcfdef5215e4f3724209abc4d062bba698196f121bed58",
+    "changelog": "Bản cập nhật v1.3.4 (29/12/2026):\n- Căn chỉnh lại nút đóng (×) trên thanh Tab tài liệu nằm gọn hoàn toàn bên trong khung Tab (không còn lệch tràn ra ngoài viền phải).\n- Nâng cấp toàn diện chức năng Tách trang PDF (SplitPDFDialog): chọn trang bằng ô tick trực tiếp hoặc nhập phạm vi, tùy chọn tách đơn trang riêng lẻ, tách gộp 1 cụm trang thành 1 file PDF, tách nhiều cụm trang tùy chỉnh (phân cách ';') hoặc chia đều mỗi N trang/file, bảo toàn nguyên vẹn chữ và chữ ký đã thêm.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-29T13:54:32",
+    "revocation_updated_at": "2026-12-29T14:29:44",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "Gcjzzrg+9CLhIgQ0JquNdM1PsiLYFFOFHsG/dFw8NxG35i7h84FK1O33YZRVWrVhvgSDG1jBWficzcKSxX7VBg=="
+  "signature": "nK/dPjG5JYUMtTvjmLc8wTLQ3UKVoEEa03tCuQOxCkA7ea/vKJu0pMYcrDwuvr4RSQtZDApecVMyct8Xl16BAg=="
 }
