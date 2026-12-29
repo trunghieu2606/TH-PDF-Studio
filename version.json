@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.4",
+    "version": "1.3.6",
     "released_at": "2026-12-29",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.4/TH_PDF_Studio.exe",
-    "sha256": "1c0a5c2e8ba3121113bcfdef5215e4f3724209abc4d062bba698196f121bed58",
-    "changelog": "Bản cập nhật v1.3.4 (29/12/2026):\n- Căn chỉnh lại nút đóng (×) trên thanh Tab tài liệu nằm gọn hoàn toàn bên trong khung Tab (không còn lệch tràn ra ngoài viền phải).\n- Nâng cấp toàn diện chức năng Tách trang PDF (SplitPDFDialog): chọn trang bằng ô tick trực tiếp hoặc nhập phạm vi, tùy chọn tách đơn trang riêng lẻ, tách gộp 1 cụm trang thành 1 file PDF, tách nhiều cụm trang tùy chỉnh (phân cách ';') hoặc chia đều mỗi N trang/file, bảo toàn nguyên vẹn chữ và chữ ký đã thêm.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.6/TH_PDF_Studio.exe",
+    "sha256": "05ecbc34e77b2d1ad94700c62a747c854df5726cd52236f9bf35fd09c6a7714b",
+    "changelog": "Bản cập nhật v1.3.6 (29/12/2026):\n- Tích hợp ký số trực tiếp bằng USB Token CA (VNPT-CA, Viettel-CA, FPT-CA, BKAV, MISA...) qua Windows Certificate Store (hỗ trợ cả CNG/KSP lẫn Legacy CryptoAPI/CSP).\n- Bổ sung tab '🔌 USB Token / Windows Store' trong hộp thoại Ký số PDF, tự động nhúng chuỗi chứng thư CA trung gian và kiểm tra Trust Chain trên Windows khi xác thực.\n- Tách lớp PdfSigner kết hợp asn1crypto (kèm bộ dựng DER RFC 5652 dự phòng), nâng bộ đệm chữ ký SIG_PLACEHOLDER_BYTES lên 32 KB (65.536 ký tự hex).\n- Chạy thao tác ký số trên luồng nền QThread (DigitalSignWorker) để không bao giờ treo giao diện khi chờ nhập mã PIN USB Token.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-29T14:29:44",
+    "revocation_updated_at": "2026-12-29T15:06:28",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "nK/dPjG5JYUMtTvjmLc8wTLQ3UKVoEEa03tCuQOxCkA7ea/vKJu0pMYcrDwuvr4RSQtZDApecVMyct8Xl16BAg=="
+  "signature": "ZzsPmC+fK0FclCAF6tAj26GCwk5lMiiLUDa7MkiNmDMzAIp7jb14eL8j1JgzsAELGi/AgL/UX5WxuqurK4X/Dg=="
 }
