@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "released_at": "2026-12-29",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.0/TH_PDF_Studio.exe",
-    "sha256": "9491acabb3235c1f2916b239e570cd02d4647f6d11e41e0be53554d5330e6e38",
-    "changelog": "Bản cập nhật v1.3.0 (29/12/2026):\n- Giới hạn chỉ mở 1 cửa sổ TH_PDF_Studio duy nhất (mở file mới tự gom vào Tab).\n- Canh trái tên Tab PDF để dễ đọc chữ đầu, nới rộng vùng Tab và thu gọn chiều cao Ribbon.\n- Sửa chữ gốc: bấm dòng khác tự bỏ khung cũ, rê vào viền hiện mũi tên 4 hướng để kéo tự do.\n- Chèn chữ: giữ cấu hình chữ lần trước, chốt xong vẫn ở Chèn chữ; Esc 1 lần thoát khung, Esc 2 lần về Xem cuộn dọc.\n- Bổ sung thanh TIP hướng dẫn tự cập nhật theo phiên bản và tự động tick sẵn 4 ô phát hành ở Tab 3 Admin.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.1/TH_PDF_Studio.exe",
+    "sha256": "cf0972d54e6871169bb9638b1b73defc0cdd0227346f37c756da4b16fd0b970a",
+    "changelog": "Bản cập nhật v1.3.1 (29/12/2026):\n- Sửa canh trái & cắt gọn tên Tab (ElideRight) để không mất chữ đầu tiêu đề.\n- Chế độ Chèn chữ: rê viền hiện mũi tên 4 hướng, click lại khung đang mở để sửa, bấm Delete để xóa nhanh.\n- Thu gọn chiều cao nút công cụ Ribbon (48px / stack 74px).\n- Lưu thành hỗ trợ đa định dạng: PDF, PNG, TXT, HTML.\n- Thẻ bản quyền chỉ hiển thị icon, tên, version và bản quyền (ẩn dòng LAN và phòng ban).",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-29T10:06:00",
+    "revocation_updated_at": "2026-12-29T11:29:23",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "4z1tF0hwaXP8vfEA8yP3tziwouCmewOc6LdAjcgIx99/Seshw6ryUaNAtU5bOQD+DSGBqIn7M+T+A9Q/HhB/Aw=="
+  "signature": "XuDHP8KxKqxm+HUlVnBvfj61bYDfpO6z06NIx9u8iYyBFefBG2GeNM5vebzW60/AcM4vpZdn4f9aA/kYJXJ0BA=="
 }
