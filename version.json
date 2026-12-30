@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.9",
+    "version": "1.3.10",
     "released_at": "2026-12-30",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.9/TH_PDF_Studio.exe",
-    "sha256": "5f4b3934588472870dc33c18b40b555a2ad7a1cf1fe053f158bae8dd1870b38c",
-    "changelog": "Bản cập nhật v1.3.9 (30/12/2026):\n- Sửa dứt điểm lỗi khởi động AttributeError: 'THPDFStudioWindow' object has no attribute 'viewer' ở bản v1.3.8 (đưa _refresh_translate_controls_ui() xuống sau khi khởi tạo self.viewer và thêm bảo vệ hasattr).\n- Giữ đầy đủ chức năng Dịch thuật PDF (Dịch đơn dòng & Dịch cả trang — Miễn phí mặc định + AI Gemini / OpenAI BYOK), Chữ ký số USB Token CA và toàn bộ tính năng chỉnh sửa PDF.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.10/TH_PDF_Studio.exe",
+    "sha256": "fc211c960c5c804a298ac6ecd6616b9177803fe78021f59ee709eb0b0688dbd0",
+    "changelog": "Bản cập nhật v1.3.10 (30/12/2026):\n- Sửa dứt điểm lỗi chức năng Dịch đơn dòng không hoạt động khi click vào dòng chữ (đưa nhánh xử lý `translate_line` về đúng `handle_point_action` thay vì nằm nhầm trong `handle_rect_action`).\n- Tối ưu thao tác di chuyển/sửa/xóa các ô dịch ngay trong chế độ Dịch: tách riêng khung dòng gốc và ô dịch, lia chuột vào ô dịch hiện mũi tên 4 hướng để kéo thả tự do 1 bước, nhấp đúp để sửa chữ, ấn Delete/Backspace để xóa tương tự Chèn chữ.\n- Hiện trạng thái '⏳ Đang dịch...' trực tiếp trên thanh phía trên trang ngay khi click dịch đơn dòng.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-30T07:54:17",
+    "revocation_updated_at": "2026-12-30T08:36:42",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "A8/Cla9q0UpSZ2kQhWpMZixd3vmt1RxN1OMprOzX4zDwgvNcausrdT1AXJgBl7P2Gp1dIm507242KjEB6Rn2Bw=="
+  "signature": "TYEbSEQY2YMRhEWTSWNCnzUjgT5Xv792xOP7dYAP40SNUjfEyQKbrw4Q1qGx+UZyHhwLUt2owcolJF2YPN95DQ=="
 }
