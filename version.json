@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.10",
+    "version": "1.3.11",
     "released_at": "2026-12-30",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.10/TH_PDF_Studio.exe",
-    "sha256": "fc211c960c5c804a298ac6ecd6616b9177803fe78021f59ee709eb0b0688dbd0",
-    "changelog": "Bản cập nhật v1.3.10 (30/12/2026):\n- Sửa dứt điểm lỗi chức năng Dịch đơn dòng không hoạt động khi click vào dòng chữ (đưa nhánh xử lý `translate_line` về đúng `handle_point_action` thay vì nằm nhầm trong `handle_rect_action`).\n- Tối ưu thao tác di chuyển/sửa/xóa các ô dịch ngay trong chế độ Dịch: tách riêng khung dòng gốc và ô dịch, lia chuột vào ô dịch hiện mũi tên 4 hướng để kéo thả tự do 1 bước, nhấp đúp để sửa chữ, ấn Delete/Backspace để xóa tương tự Chèn chữ.\n- Hiện trạng thái '⏳ Đang dịch...' trực tiếp trên thanh phía trên trang ngay khi click dịch đơn dòng.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.11/TH_PDF_Studio.exe",
+    "sha256": "818ea8c4ad4fe04f2d6ea9b33ef3da8f135a131f4e7136d8cd4d589bfde07ce4",
+    "changelog": "Bản cập nhật v1.3.11 (30/12/2026):\n- Làm trong suốt hoàn toàn khung chữ (cả lúc gõ, nhấp chọn, kéo di chuyển và khi chốt xuống PDF): bỏ nền trắng mờ mặc định và thanh xanh trên khung để chỉ thấy chữ, không che nền bảng màu hay số liệu phía sau.\n- Tối ưu dịch dòng đa ngôn ngữ (Pháp / Anh / Trung... trên cùng 1 hàng): tự động tách ưu tiên phần Tiếng Anh dịch sang DUY NHẤT 1 dòng Tiếng Việt ngắn gọn (truyền trực tiếp sl=en cho kết quả chính xác, không lặp lại 2-3 ngôn ngữ).\n- Giữ chữ dịch nằm gọn trong vách cột của bảng (không tràn sang cột số đo kế bên).",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-30T08:36:42",
+    "revocation_updated_at": "2026-12-30T09:09:42",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "TYEbSEQY2YMRhEWTSWNCnzUjgT5Xv792xOP7dYAP40SNUjfEyQKbrw4Q1qGx+UZyHhwLUt2owcolJF2YPN95DQ=="
+  "signature": "S1GLviTZ7wv4IHrGND+LL1X97Xa0qQdm5lGcSK0VUl0I/7u5LVAQ1sSZRp+l4Y2SkCqgeBGJ30l/QnCH6kP6BA=="
 }
