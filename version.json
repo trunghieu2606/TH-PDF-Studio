@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.8",
-    "released_at": "2026-12-29",
+    "version": "1.3.9",
+    "released_at": "2026-12-30",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.8/TH_PDF_Studio.exe",
-    "sha256": "1caf9702661aad1bb59fb0f86b9d8568ac088d10aeee88bca6b188a0ac123236",
-    "changelog": "Bản cập nhật v1.3.8 (29/12/2026):\n- Bổ sung chức năng Dịch thuật PDF (Miễn phí không cần API Key làm mặc định; tùy chọn nhập Google Gemini / OpenAI API Key riêng mã hóa an toàn bằng Windows DPAPI).\n- Dịch đơn dòng: click dòng chữ gốc bất kỳ để dịch tự động vào khoảng trắng cạnh bên; mặc định mở khung mờ trong suốt chờ duyệt (click sang dòng tiếp theo tự chốt dòng cũ), kèm ô tick 'Tự chốt ngay' để dịch liên hoàn tốc độ cao.\n- Dịch cả trang: tự động lọc bỏ số/mã size/dòng đã là tiếng Việt, dịch theo lô trên luồng nền QThread (có tiến trình & nút Hủy), đặt bản dịch thông minh chống chồng lấn trong 1 bước Ctrl+Z, kèm nút '🗑 Xóa dịch trang'.\n- Khi ô bảng quá chật (không còn khoảng trắng phải/dưới/trái), tự thu nhỏ cỡ chữ đặt sát dưới dòng gốc kèm nền trắng mờ nhẹ để luôn dễ đọc.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.9/TH_PDF_Studio.exe",
+    "sha256": "5f4b3934588472870dc33c18b40b555a2ad7a1cf1fe053f158bae8dd1870b38c",
+    "changelog": "Bản cập nhật v1.3.9 (30/12/2026):\n- Sửa dứt điểm lỗi khởi động AttributeError: 'THPDFStudioWindow' object has no attribute 'viewer' ở bản v1.3.8 (đưa _refresh_translate_controls_ui() xuống sau khi khởi tạo self.viewer và thêm bảo vệ hasattr).\n- Giữ đầy đủ chức năng Dịch thuật PDF (Dịch đơn dòng & Dịch cả trang — Miễn phí mặc định + AI Gemini / OpenAI BYOK), Chữ ký số USB Token CA và toàn bộ tính năng chỉnh sửa PDF.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-29T16:36:47",
+    "revocation_updated_at": "2026-12-30T07:54:17",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "X3DD/5IQb5VZkVA2x7fOo/TeTPzPXyPPClNVgvUZCI4J/ltkrxafrtSRdU9bsgH0/x1qWB9Tf7imtM4/6Lo5CA=="
+  "signature": "A8/Cla9q0UpSZ2kQhWpMZixd3vmt1RxN1OMprOzX4zDwgvNcausrdT1AXJgBl7P2Gp1dIm507242KjEB6Rn2Bw=="
 }
