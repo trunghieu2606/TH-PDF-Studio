@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.11",
+    "version": "1.3.12",
     "released_at": "2026-12-30",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.11/TH_PDF_Studio.exe",
-    "sha256": "818ea8c4ad4fe04f2d6ea9b33ef3da8f135a131f4e7136d8cd4d589bfde07ce4",
-    "changelog": "Bản cập nhật v1.3.11 (30/12/2026):\n- Làm trong suốt hoàn toàn khung chữ (cả lúc gõ, nhấp chọn, kéo di chuyển và khi chốt xuống PDF): bỏ nền trắng mờ mặc định và thanh xanh trên khung để chỉ thấy chữ, không che nền bảng màu hay số liệu phía sau.\n- Tối ưu dịch dòng đa ngôn ngữ (Pháp / Anh / Trung... trên cùng 1 hàng): tự động tách ưu tiên phần Tiếng Anh dịch sang DUY NHẤT 1 dòng Tiếng Việt ngắn gọn (truyền trực tiếp sl=en cho kết quả chính xác, không lặp lại 2-3 ngôn ngữ).\n- Giữ chữ dịch nằm gọn trong vách cột của bảng (không tràn sang cột số đo kế bên).",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.12/TH_PDF_Studio.exe",
+    "sha256": "7f3ab1099422e7a84d96e9c5245634ad6af6623e2cf96de6bece75cbd82910ac",
+    "changelog": "Bản cập nhật v1.3.12 (30/12/2026):\n- Kiến trúc lớp chữ riêng biệt (Form XObject gắn nhãn /THTextID) cho toàn bộ Chèn chữ và Dịch thuật: di chuyển hoặc xóa khung chữ/dịch KHÔNG BAO GIỜ làm mất hay chạm vào chữ gốc bên dưới của file PDF.\n- Khi nhấp vào khung chữ/dịch để di chuyển hoặc chỉnh sửa: tự động ẩn bản cũ trên trang PDF và khung chấm cũ để chữ di chuyển theo khung mượt mà, KHÔNG còn tình trạng 2 lớp chữ chồng chéo lên nhau. Nếu bấm Esc / ✕ / không chốt, chữ tự động trả về đúng vị trí cũ.\n- Cải tiến thuật toán tìm khoảng trắng cho bảng POM (loại bỏ báo động giả do đường kẻ ngang mảnh của ô bảng, căn giữa chiều dọc theo hàng gốc, bổ sung hướng đặt phía trên), giúp khung dịch luôn ưu tiên thả vào khoảng trắng trống bên cạnh.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-30T09:09:42",
+    "revocation_updated_at": "2026-12-30T09:24:22",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "S1GLviTZ7wv4IHrGND+LL1X97Xa0qQdm5lGcSK0VUl0I/7u5LVAQ1sSZRp+l4Y2SkCqgeBGJ30l/QnCH6kP6BA=="
+  "signature": "IleyRbTR48GsKfJx8ss9vE5dt/hHepdVtxvfBeupwGpPQfbFld0gH/WoABJscxmuUfmwYGkH42lHVF2hlS0vCA=="
 }
