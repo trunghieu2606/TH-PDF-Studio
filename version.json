@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.17",
+    "version": "1.3.18",
     "released_at": "2026-12-30",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.17/TH_PDF_Studio.exe",
-    "sha256": "6d65e6f710bd3ead0fc0f85da1a9640ad27fa0163961572d8411c6c8933be84a",
-    "changelog": "Bản cập nhật v1.3.17 (30/12/2026):\n- Loại bỏ nút '✔ Chốt' trên thanh nổi của Chèn chữ, Sửa chữ gốc, Dịch thuật và Chèn chữ ký/Ảnh: gõ chữ, sửa chữ hoặc kéo di chuyển khung xong chỉ cần click ra ngoài khung (hoặc nhấn Esc / đổi công cụ) là TỰ ĐỘNG DUYỆT lưu luôn vào PDF.\n- Khi click ra vùng trống để duyệt & đóng khung chữ đang mở, phần mềm KHÔNG tạo nhầm khung chữ rỗng mới trên cùng cú click đó.\n- Bổ sung nút '↶' nhỏ gọn trên thanh nổi (cạnh nút '🗑 Xóa') để hủy thay đổi về vị trí cũ nếu cần, đồng thời giữ nguyên hoàn tác Ctrl + Z đầy đủ.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.18/TH_PDF_Studio.exe",
+    "sha256": "895a16753f8f2471a51859eb32d4e00e29a7ee572ca3b1ebd5fed06313045d4b",
+    "changelog": "Bản cập nhật v1.3.18 (30/12/2026):\n- Bổ sung Dịch theo đoạn văn (chọn nhiều dòng cùng lúc): trong chế độ Dịch dòng / đoạn, chỉ cần kéo chuột khoanh vùng nhiều dòng văn bản (hiện khung xanh và đếm số dòng trực tiếp) rồi thả chuột để tự động ghép đúng thứ tự đọc, dịch 1 lần nguyên đoạn liền mạch và đặt gọn nhiều dòng vào khoảng trắng cạnh đoạn văn gốc.\n- Bổ sung cảnh báo lưu trước khi thoát phần mềm (closeEvent) và khi đóng Tab: tự phát hiện mọi file có thay đổi chưa lưu, khung chữ đang mở chưa duyệt hoặc tác vụ dịch đang chạy, hiển thị 3 nút rõ ràng ('💾 Lưu & Thoát' / 'Không lưu' / 'Hủy') để không bao giờ bị mất dữ liệu khi lỡ bấm tắt.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-30T13:50:19",
+    "revocation_updated_at": "2026-12-30T15:44:59",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "wQcxA1RhiFk5ImtQyh4XKGsdOgusga05glN7BtfYBcWiJzbF8dT6FGBFcsStW1ek0Zdd/3ZMoMCHATyu9MUSAA=="
+  "signature": "IIH8Fb9UgQoecahwuuh4yCqzVW5powzkDITc1On/f0UGgvHhmYacjp3H4bTT7EsdlfVNd2BPpLba0F32JfN6Bg=="
 }
