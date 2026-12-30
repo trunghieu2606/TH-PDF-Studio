@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.14",
+    "version": "1.3.15",
     "released_at": "2026-12-30",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.14/TH_PDF_Studio.exe",
-    "sha256": "4a39e47f62792f34882518d79f1550b0b88194ba21bde4fd9ddf247143ce4131",
-    "changelog": "Bản cập nhật v1.3.14 (30/12/2026):\n- Sửa dứt điểm lỗi TypeError khi mở hộp thoại TIP trên PyQt6 (thay thế tham số float trong QFont bằng setPointSizeF qua hàm _make_font).\n- Bọc bảo vệ try/except cho show_tips_dialog() và try/finally cho QPainter vẽ hình minh họa để ứng dụng không bao giờ bị tự tắt khi mở hướng dẫn.\n- Giữ trọn 9 chuyên đề hướng dẫn có hình minh họa 2x HiDPI, tìm kiếm nhanh, phím tắt F1 và mục 'Có gì mới'.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.15/TH_PDF_Studio.exe",
+    "sha256": "01a2f10a6db3db54296e4e3b1af98257615845d4d21e78ac22f2dce463b1b4b5",
+    "changelog": "Bản cập nhật v1.3.15 (30/12/2026):\n- Sửa dứt điểm lỗi TypeError: setPixmap(...): unexpected type 'NoneType' khi mở hộp thoại TIP ở bản v1.3.14 (khôi phục đúng lệnh p.end() và return pm trong render_tip_illustration và dọn lệnh dư ở cuối _paint_tip_scene).\n- Kiểm thử thực thi toàn bộ 9 hình ảnh minh họa TIP ở cả giao diện Sáng và Tối.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-30T10:03:51",
+    "revocation_updated_at": "2026-12-30T10:14:48",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "O4KW7s/e4uNvIZSEv+eX0HF3JlhksP98vgP14cOsBR5IHKL4EwrZoNnfovuXvs04vpvLbeJIR8sLpZF02zebAg=="
+  "signature": "p+0355bB/114+xFAqIJDPfh8XSd1RCSsvZL3vpRYuQ276FfdSnK8lcjISp/1ZsZmqfygIc6y+tL6g/kVu4fZCQ=="
 }
