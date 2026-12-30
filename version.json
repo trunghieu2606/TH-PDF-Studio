@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.12",
+    "version": "1.3.13",
     "released_at": "2026-12-30",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.12/TH_PDF_Studio.exe",
-    "sha256": "7f3ab1099422e7a84d96e9c5245634ad6af6623e2cf96de6bece75cbd82910ac",
-    "changelog": "Bản cập nhật v1.3.12 (30/12/2026):\n- Kiến trúc lớp chữ riêng biệt (Form XObject gắn nhãn /THTextID) cho toàn bộ Chèn chữ và Dịch thuật: di chuyển hoặc xóa khung chữ/dịch KHÔNG BAO GIỜ làm mất hay chạm vào chữ gốc bên dưới của file PDF.\n- Khi nhấp vào khung chữ/dịch để di chuyển hoặc chỉnh sửa: tự động ẩn bản cũ trên trang PDF và khung chấm cũ để chữ di chuyển theo khung mượt mà, KHÔNG còn tình trạng 2 lớp chữ chồng chéo lên nhau. Nếu bấm Esc / ✕ / không chốt, chữ tự động trả về đúng vị trí cũ.\n- Cải tiến thuật toán tìm khoảng trắng cho bảng POM (loại bỏ báo động giả do đường kẻ ngang mảnh của ô bảng, căn giữa chiều dọc theo hàng gốc, bổ sung hướng đặt phía trên), giúp khung dịch luôn ưu tiên thả vào khoảng trắng trống bên cạnh.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.13/TH_PDF_Studio.exe",
+    "sha256": "7b883364b3851f36f77e9e39e88fa81401c402fdf249a4caf8b4e1bbec29fd1b",
+    "changelog": "Bản cập nhật v1.3.13 (30/12/2026):\n- Bổ sung nút '💡 TIP — Hướng dẫn có ảnh' ngay trên thanh TIP, nút '💡 TIP' trên thanh Ribbon, tab Bảo mật & Bản quyền, menu chính và phím tắt F1.\n- Xây dựng hộp thoại Cẩm nang hướng dẫn trực quan (VisualTipsDialog) gồm 9 chuyên đề công cụ kèm hình ảnh minh họa vector sắc nét (2x HiDPI), thanh tìm kiếm nhanh, hỗ trợ giao diện Sáng/Tối và tự động mở đúng chủ đề của công cụ đang chọn.\n- Tích hợp sẵn file RELEASE_NOTES.txt vào gói .exe để mục 'Có gì mới' trong hộp thoại TIP luôn tự động cập nhật theo phiên bản.",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-30T09:24:22",
+    "revocation_updated_at": "2026-12-30T09:46:13",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "IleyRbTR48GsKfJx8ss9vE5dt/hHepdVtxvfBeupwGpPQfbFld0gH/WoABJscxmuUfmwYGkH42lHVF2hlS0vCA=="
+  "signature": "gaoXElvxT6M705ulLgyErVOjbp08ZiRB3K0qNXh0yHFSFwjs2zfcDcKAKC6qZEXqXe7kNFsULviVEj6wM+1OAQ=="
 }
