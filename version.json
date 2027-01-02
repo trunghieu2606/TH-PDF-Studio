@@ -10,8 +10,8 @@
     "changelog": "Bản cập nhật v1.3.20 (02/01/2027):\n- Đóng dấu thông minh v2 (src/stamp_module.py):",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2027-01-02T10:33:00",
+    "revocation_updated_at": "2027-01-02T10:55:32",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "GwXXPBf0tJwqxXYVkONhLEL+TVpN7HRtkXrSIrDiVWpwGEM7J2LGdhWyFwD3TXDEW5pA6sPCX5HZ0VbnuQGjDQ=="
+  "signature": "0bRN3D52VvbukKGeqjksoTggbfboZXk7Iw6YrV/7yrOqR4EGM5ySTYI5sGsKLXYnX2LyVkNcTXpMnNHw0efFAw=="
 }
