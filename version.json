@@ -9,9 +9,11 @@
     "sha256": "88aaeaf051dd4981da624d5bfed23641983af8bc18a6e92b34d58d36eadeb1fc",
     "changelog": "Bản cập nhật v1.3.20 (02/01/2027):\n- Đóng dấu thông minh v2 (src/stamp_module.py):",
     "force_update": true,
-    "revoked_hwids": [],
-    "revocation_updated_at": "2027-01-02T10:55:32",
+    "revoked_hwids": [
+      "TH-505B-5D20-5A7B"
+    ],
+    "revocation_updated_at": "2027-01-02T11:05:26",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "0bRN3D52VvbukKGeqjksoTggbfboZXk7Iw6YrV/7yrOqR4EGM5ySTYI5sGsKLXYnX2LyVkNcTXpMnNHw0efFAw=="
+  "signature": "yOAUPHTwR/O5ge8XRdk0sHKFiJMqVaEL2Y8XFPqwK6QomH9IPEwFl7wbuECAwsuNuSoW0F5CBmJ+PXwhcf52DA=="
 }
