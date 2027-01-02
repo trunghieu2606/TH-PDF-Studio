@@ -1,19 +1,19 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.29",
+    "version": "1.3.31",
     "released_at": "2027-01-02",
     "package_type": "zip",
-    "lan_file": "TH_PDF_Studio_v1.3.29.zip",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.29/TH_PDF_Studio.zip",
-    "sha256": "29800f3b85632aa9651da7e49eb05caf5abebcc7640c0c6845e49107949ef0a0",
-    "changelog": "Bản cập nhật v1.3.29 (02/01/2027):\n- Nâng cấp src/github_sync.py:\n- Nâng cấp Tab 3 của src/admin_keygen.py:",
+    "lan_file": "TH_PDF_Studio_v1.3.31.zip",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.31/TH_PDF_Studio.zip",
+    "sha256": "4a6010b1afe3769a733cdd27beeb9887aff357b2e6d6a0c3ded3be3daef3108d",
+    "changelog": "Bản cập nhật v1.3.31 (02/01/2027):\n- Nâng cấp src/compare_module.py:",
     "force_update": true,
     "revoked_hwids": [
       "TH-505B-5D20-5A7B"
     ],
-    "revocation_updated_at": "2027-01-02T15:16:32",
+    "revocation_updated_at": "2027-01-02T15:39:35",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "vNIGukDKH5hP1YKVGQY1QGY73K8ufUaJB6nfiUvXovjmjK9uwlBYp5xMO6AM3cPwEY+yQ50CL6iuHiSZdElCCw=="
+  "signature": "9+2AhT+/ipKBGHRrxIGKFSw/ANiHDD2C1mVeaa/7B1W8xDA+OeBHQW4wQDQUOVxwYGDkTNcq2oBXXthpBF06BA=="
 }
