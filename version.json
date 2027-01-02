@@ -1,19 +1,19 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.25",
+    "version": "1.3.27",
     "released_at": "2027-01-02",
-    "package_type": "exe",
-    "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.25/TH_PDF_Studio.exe",
-    "sha256": "e1179528fdfc0e5cd66ca4d7260aeb6be449191c81b93273ccaa6d95c96685c8",
-    "changelog": "Bản cập nhật v1.3.25 (02/01/2027):\n- Quay lại cơ chế đóng gói đơn giản 1 file duy nhất Output\\TH_PDF_Studio.exe và Output\\admin_keygen.exe (loại bỏ thư mục _internal\\, gói .zip và Inno Setup để dễ triển khai, không lo xóa nhầm tệp).\n- Giữ trọn vẹn toàn bộ tính năng và tối ưu tốc độ khởi động mới nhất (cache mã máy HWID theo MachineGuid, kiểm tra Key Offline trước ổ LAN X:\\, nạp lười module nặng, kiểm tra single-instance trước khi nạp PyQt6, tự động sao lưu sổ key 4 vị trí và Đóng dấu thông minh v2).\n- Tự động dọn thư mục Output\\TH_PDF_Studio\\ và Output\\TH_PDF_Studio.zip cũ trong CAI_DAT_VA_TAO_EXE.bat (vẫn giữ nguyên Output\\keys\\ và sổ bản quyền).",
+    "package_type": "zip",
+    "lan_file": "TH_PDF_Studio_v1.3.27.zip",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.27/TH_PDF_Studio.zip",
+    "sha256": "41f1c73741647397f240f9f13200782e4bcf00e93d0d34093739d17f62645cf5",
+    "changelog": "Bản cập nhật v1.3.27 (02/01/2027):\n- CAI_DAT_VA_TAO_EXE.bat: tự động chạy `attrib +h` đánh dấu ẩn cho thư mục `Output\\TH_PDF_Studio\\_internal` ngay sau bước build `--onedir` (và tự gỡ cờ ẩn trước khi dọn thư mục build cũ).\n- src/pack_onedir_zip.py: tự động gắn thuộc tính Hidden (Windows API) cho `_internal` trên đĩa, đồng thời ghi rõ thuộc tính DOS Hidden (`0x12`) cho mục `TH_PDF_Studio/_internal/` bên trong file `Output\\TH_PDF_Studio.zip` để khi giải nén bằng WinRAR / 7-Zip / Windows Explorer tự động giữ nguyên trạng thái ẩn.\n- src/updater_module.py: tự động gắn lại thuộc tính Hidden (`attrib +h`) cho `_internal` sau mỗi lần Auto-Update qua gói `.zip`.",
     "force_update": true,
     "revoked_hwids": [
       "TH-505B-5D20-5A7B"
     ],
-    "revocation_updated_at": "2027-01-02T14:36:00",
+    "revocation_updated_at": "2027-01-02T14:47:36",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "znpPog+DbgewEJ9iwo6yNBwFMJjnzs4pxu5l7j+u5WQYmyVOJ47HsfNpknjdeAFYF6WpOR47tMk6hnAIBuACAw=="
+  "signature": "eYFLv/X6CjxoB3i26aKT6B0DiYqd+PLyrCMXYrirsBGPEVpQuXB9wRr/5CU0rdA0mheaGqKmDJl60kAa0eTrCw=="
 }
