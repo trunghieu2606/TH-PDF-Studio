@@ -1,17 +1,17 @@
 {
   "payload": {
     "product": "TH_PDF_STUDIO",
-    "version": "1.3.19",
-    "released_at": "2026-12-30",
+    "version": "1.3.20",
+    "released_at": "2027-01-02",
     "package_type": "exe",
     "lan_file": "TH_PDF_Studio.exe",
-    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.19/TH_PDF_Studio.exe",
-    "sha256": "cc197c7eacc6c8b48ff61c27aeb92f22108d9f6b9d419047e57562840e4c8736",
-    "changelog": "Bản cập nhật v1.3.19 (30/12/2026):\n- Đóng dấu hàng loạt: bổ sung chế độ '✨ Tự động tìm vị trí trắng thông minh' (dùng ảnh tích phân 2D tự động quét từng trang để đặt con dấu vào khoảng trắng sạch không đè chữ, hình vẽ hay bảng màu).\n- Chọn sẵn mặc định mục kích thước 'Cố định theo mm' (45.0 mm) để con dấu giữ kích thước thực chuẩn trên mọi khổ giấy.\n- Hỗ trợ lăn chuột trực tiếp trên khung Xem trước trực tiếp để chuyển nhanh qua lại giữa các trang.",
+    "web_url": "https://github.com/trunghieu2606/TH-PDF-Studio/releases/download/v1.3.20/TH_PDF_Studio.exe",
+    "sha256": "88aaeaf051dd4981da624d5bfed23641983af8bc18a6e92b34d58d36eadeb1fc",
+    "changelog": "Bản cập nhật v1.3.20 (02/01/2027):\n- Đóng dấu thông minh v2 (src/stamp_module.py):",
     "force_update": true,
     "revoked_hwids": [],
-    "revocation_updated_at": "2026-12-30T15:58:55",
+    "revocation_updated_at": "2027-01-02T10:33:00",
     "issuer": "TRUNG HIEU"
   },
-  "signature": "FVI7iMkKQI8YKWsDNK/NBfFB6F2Yt6wQUJzjKHtgbofZuET8a5PwVfxu8B+bOUc+i8+RPDwtAQtT6+bz4D2uBA=="
+  "signature": "GwXXPBf0tJwqxXYVkONhLEL+TVpN7HRtkXrSIrDiVWpwGEM7J2LGdhWyFwD3TXDEW5pA6sPCX5HZ0VbnuQGjDQ=="
 }
